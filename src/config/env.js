@@ -12,5 +12,7 @@ function requireEnv(name) {
 
 export const env = {
   port: Number(process.env.PORT || 3001),
-  openAiApiKey: requireEnv('OPENAI_API_KEY'),
+  openaiApiKey: requireEnv('OPENAI_API_KEY'),
+  supabaseUrl: process.env.SUPABASE_URL || '',
+  supabaseServiceRoleKey: process.env.SUPABASE_SERVICE_ROLE_KEY || '',
 };
